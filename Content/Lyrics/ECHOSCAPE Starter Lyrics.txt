@@ -1,0 +1,9 @@
+# HoloVox lyric file: one phrase per line. Hyphens split syllables, spaces split words.
+# Copy your own .txt files to <drive>/HoloVox/Lyrics on the MPC.
+you're my sug-ar high
+neon hearts on re-peat
+float a-way with me
+lo-sing sig-nal ba-by
+pink sky in my head
+call me when you're lone-ly
+ech-o-scape ech-o-scape
