@@ -1,0 +1,17 @@
+{
+  "name": "HoloVox",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "EhVx",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Instrument",
+  "file32": "VST/holovox-arm32.so",
+  "file64": "VST/holovox-arm64.so",
+  "description": "HoloVox: a singing vocal synth that sings your lyrics. Sing, choir and tempo-synced chop modes, six voices, built-in FX and macros.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}

@@ -1,0 +1,218 @@
+{
+ "kit": {
+  "theme": "mpc-red",
+  "accent": "ffff3cc8"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "VOICE",
+   "controls": [
+    {
+     "param": "Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Phrase",
+     "widget": "knob"
+    },
+    {
+     "param": "Voice",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Formant",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Breath",
+     "widget": "knob"
+    },
+    {
+     "param": "Vibrato",
+     "widget": "knob"
+    },
+    {
+     "param": "Vib Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob"
+    },
+    {
+     "param": "Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Consonants",
+     "widget": "knob"
+    },
+    {
+     "param": "Unison",
+     "widget": "knob"
+    },
+    {
+     "param": "Detune",
+     "widget": "knob"
+    },
+    {
+     "param": "Choir Vowel",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Output",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "CHOP",
+   "controls": [
+    {
+     "param": "Chop Pattern",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Chop Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Chop Gate",
+     "widget": "knob"
+    },
+    {
+     "param": "Chop Pitch",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Phrase",
+     "widget": "knob"
+    },
+    {
+     "param": "Voice",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "FX",
+   "controls": [
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Crush",
+     "widget": "knob"
+    },
+    {
+     "param": "Filter",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Reso",
+     "widget": "knob"
+    },
+    {
+     "param": "Chorus",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Time",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Delay Fdbk",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb Size",
+     "widget": "knob"
+    },
+    {
+     "param": "Output",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "MACRO",
+   "controls": [
+    {
+     "param": "Breath Macro",
+     "widget": "knob"
+    },
+    {
+     "param": "Robot Macro",
+     "widget": "knob"
+    },
+    {
+     "param": "Space Macro",
+     "widget": "knob"
+    },
+    {
+     "param": "Glitter Macro",
+     "widget": "knob"
+    },
+    {
+     "param": "Formant",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Breath",
+     "widget": "knob"
+    },
+    {
+     "param": "Vibrato",
+     "widget": "knob"
+    },
+    {
+     "param": "Output",
+     "widget": "knob"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff1e0832",
+  "text": "fffff0fb",
+  "muted": "ffc89be6"
+ }
+}
